@@ -1,6 +1,13 @@
 # Suiko AI
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/branding/suiko-logo-light.svg">
+  <img src="docs/branding/suiko-logo.svg" alt="Suiko AI wordmark with a proofreader’s caret" width="280">
+</picture>
+
 Suiko AI is a ServiceNow app for a small newsroom or media team. An editor saves an article, script, or caption. Gemini summarizes the draft, compares it with the previous version when there is one, suggests tags and a description, and flags passages that may conflict with shared rules. People decide what can go out.
+
+**推敲 (Suikou)** means carefully revising and polishing a draft. The logo uses a proofreader’s caret with a tapered brush tip. [Demo intro slide](docs/branding/suiko-demo-intro.png) · [Logo SVG](docs/branding/suiko-logo.svg) · [Transparent PNG](docs/branding/suiko-logo.png) · [Caret SVG](docs/branding/suiko-caret.svg)
 
 **Team Backyardigans.** Claim a ticket in [GitHub Issues](https://github.com/DeonHolo/suiko-ai/issues). Each ticket has steps, a prompt for your coding assistant, and a check you can demo. [Team task overview](TEAM-TASKS.md)
 
@@ -13,6 +20,18 @@ Suiko AI is a ServiceNow app for a small newsroom or media team. An editor saves
 3. To try your own draft, choose **New story**, select its format and kind, paste the text, public links and optional context, then click **Save version → Review this version**. An applicable approved rule can ask Suiko to read the links. Open the claim/source passages and choose which metadata to save. The designated editor can [set up and approve editorial rules](docs/18-approved-rule-setup.md).
 
 The workspace separates Story, Stories and Rules. It resumes your last story and keeps technical details tucked away. Archive, legal tasks, all-story filters and human decisions need the teammate APIs before their controls become available. [Screen plan and acceptance status](docs/24-newsroom-workspace.md)
+
+## Screenshots
+
+The local build shown here uses fictional story records and a sample review.
+
+**Stories**
+
+![Suiko AI Stories with the new masthead, three fictional drafts, and editorial status labels](docs/images/suiko-stories.jpg)
+
+**Story review**
+
+![Suiko AI showing a listening-room draft beside its review overview and a flagged source conflict](docs/images/suiko-review.jpg)
 
 ## Start your part
 

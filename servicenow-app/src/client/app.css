@@ -61,8 +61,9 @@ button.text-button { min-height: 0; padding: 0; text-decoration: underline; text
   column-gap: 32px;
   row-gap: 4px;
 }
-.brand { font-family: 'Instrument Serif', Georgia, serif; font-size: 35px; color: var(--green-dark); text-decoration: none; line-height: 1; }
-.brand span { font-family: 'DM Sans', 'Segoe UI', sans-serif; font-size: 12px; vertical-align: middle; }
+.brand { display: inline-flex; align-items: center; gap: 8px; font-family: 'Instrument Serif', Georgia, serif; font-size: 35px; color: var(--green-dark); text-decoration: none; line-height: 1; }
+.brand-mark { flex: none; color: var(--green); }
+.brand small { font-family: 'DM Sans', 'Segoe UI', sans-serif; font-size: 12px; vertical-align: middle; }
 nav { display: flex; flex-wrap: wrap; gap: 4px; }
 nav a { display: flex; align-items: center; min-height: 44px; padding: 6px 13px; border-radius: 6px; color: var(--muted); text-decoration: none; font-weight: 650; }
 nav a:hover, nav a[aria-current] { background: var(--green-light); color: var(--green-dark); }
