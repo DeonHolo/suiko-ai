@@ -58,6 +58,9 @@ test('opening Suiko resumes the signed-in editor’s last story and keeps model 
   mock.method(reviewService, 'state', async id => id ? state(river, { runs: [completed()] }) : state());
   render(<App />);
   await screen.findByRole('heading', { name: river.title, level: 1 });
+  const brandLink = screen.getByRole('link', { name: 'Suiko AI' });
+  assert.equal(brandLink.getAttribute('href'), './x_2236136_suiko_ai_review.do?page=stories');
+  assert.equal(brandLink.querySelector('.brand-mark').getAttribute('aria-hidden'), 'true');
   assert.equal(window.location.search, '?story=river');
   assert.equal(screen.getByLabelText('Story text').value, river.text);
   assert.equal(screen.queryByRole('button', { name: 'Archive story' }) === null, true);

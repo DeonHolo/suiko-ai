@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Toaster, toast } from 'sonner';
 import { reviewService, workspaceService } from './services/ReviewService';
 import Archive from './Archive';
+import { caretPath } from './brand';
 import Dialog from './Dialog';
 import LegalReview from './LegalReview';
 import { formats, kinds, localDateTime } from './presentation';
@@ -374,7 +375,12 @@ export default function App() {
         <a className="brand" href={href(data ? 'stories' : 'legal')} onClick={event => {
           if (!isNormalClick(event)) return;
           event.preventDefault(); if (!busy) navigate(data ? 'stories' : 'legal');
-        }}>Suiko <span>AI</span></a>
+        }}>
+          <svg className="brand-mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+            <path d={caretPath} fill="currentColor" />
+          </svg>
+          <span>Suiko <small>AI</small></span>
+        </a>
         <nav aria-label="Main">
           {data && <NavLink page="stories" current={page === 'stories' || page === 'story'} onNavigate={value => !busy && navigate(value)}>Stories</NavLink>}
           {data?.can_manage_rules && <NavLink page="rules" current={page === 'rules'} onNavigate={value => !busy && navigate(value)}>Rules</NavLink>}
